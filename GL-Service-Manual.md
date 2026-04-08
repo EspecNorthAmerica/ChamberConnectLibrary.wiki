@@ -16,7 +16,7 @@ The Service page is located in the Setup menu, under the Configuration submenu. 
 
 ![Service page on the HMI](https://bitbucket.org/repo/yRoG7Eb/images/3625386737-service-page-localhost-001.png)
 
-If a user logs in remotely via a Web browser from a PC on the local network, they must have read/write privileges for the Setup menu in order to access the Service page. If the Service page is grayed out, you lack [TOC]
+If a user logs in remotely via a Web browser from a PC on the local network, they must have read/write privileges for the Setup menu in order to access the Service page. If the Service page is grayed out, that user lacks read/write privileges to the Service page.  
 
 # 1 Service Menu Overview 
 
