@@ -1,0 +1,558 @@
+[TOC]
+
+# 1 Service Menu Overview 
+
+This document describes the procedures for configuring the GL service menu and is intended solely for ESPEC technicians and engineers with advanced expertise in GL system settings.
+
+| CAUTION  | CAUTION                            |
+|----------|------------------------------------|
+| PROHIBIT | **Do not use this [Service page]** |
+|          | Only ESPEC service representatives use this function to adjust the setting parameters. Altering settings without authorization at your own discretion can cause accidents. ESPEC is not responsible for damages or injuries caused by user-adjusted parameters. |
+
+
+## 1.1 Service Page
+
+The Service page is located in the Setup menu, under the Configuration submenu. The user logged in by the GL system as the localhost user on the HMI can access the Service page via Setup in the menu bar or the system menu via the hamburger button. 
+
+![Service page on the HMI](https://bitbucket.org/repo/yRoG7Eb/images/3625386737-service-page-localhost-001.png)
+
+If a user logs in remotely via a Web browser from a PC on the local network, they must have read/write privileges for the Setup menu in order to access the Service page. If the Service page is grayed out, you lack [TOC]
+
+# 1 Service Menu Overview 
+
+This document describes the procedures for configuring the GL service menu and is intended solely for ESPEC technicians and engineers with advanced expertise in GL system settings.
+
+| CAUTION  | CAUTION                            |
+|----------|------------------------------------|
+| PROHIBIT | **Do not use this [Service page]** |
+|          | Only ESPEC service representatives use this function to adjust the setting parameters. Altering settings without authorization at your own discretion can cause accidents. ESPEC is not responsible for damages or injuries caused by user-adjusted parameters. |
+
+
+## 1.1 Service Page
+
+The Service page is located in the Setup menu, under the Configuration submenu. The user logged in by the GL system as the localhost user on the HMI can access the Service page via Setup in the menu bar or the system menu via the hamburger button. 
+
+![Service page on the HMI](https://bitbucket.org/repo/yRoG7Eb/images/3625386737-service-page-localhost-001.png)
+
+If a user logs in remotely via a Web browser from a PC on the local network, they must have read/write privileges for the Setup menu in order to access the Service page. If the Service page is grayed out, you lack the write privilege for the Setup menu (see figure below).
+
+![Service page disabled](https://bitbucket.org/repo/yRoG7Eb/images/3162453210-service-page-remote-001.png)
+
+## 1.2 Log into Service 
+
+The Service page is password protected. Contact ESPEC customer service for assistance regarding the password to the Service page. The following procedure outlines the steps to access the Service page via the Menu bar. 
+
+**_Procedure:_** 
+
+1. Select **Setup** on the menu bar (or the Setup button on the home page)
+2. Select **Configuration**
+3. Select **Service** (see arrow)
+4. Enter the password and select **Submit**
+
+    ![Logging in to the Service page](https://bitbucket.org/repo/yRoG7Eb/images/3521979888-login-to-service-menu-001b.png)
+
+Once authentication is successful, the Service page appears as shown below:
+
+![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/560504880-gl-service-menu-002.png)
+
+The Service page is divided into three groups. 
+
+(INSERT FIGURE HERE)
+
+1. General service configuration options
+2. Server setup options
+3. PLC and Chamber Setup Actions 
+
+# 2 General Service Configuration Page
+
+This chapter provides an overview of the general configuration options available for all components and devices in the GL chamber.
+
+## 2.1 Analog Input Calibration/Configuration 
+
+Calibration and configuration on all devices in the chamber are configured on this page. Each device consists of Input Value and Calibration. Maximum and minimum input values, scaled value, offset and scale-offset values. They must be entered in the designated location. 
+
+(INSERT IMAGE) 
+
+## 2.2 Control Loop PID Configuration 
+
+The Control Loop PID page consists of one to two configuration panes: Temperature and Humidity. Each pane (see figure below) allows parameter settings for each PID. 
+
+(INSERT IMAGE) 
+
+## 2.3 Digital Input Configuration 
+
+The Digital Input Configuration page provides a table of configurable alarm triggers. The checkboxes in the second (middle) column can be selected to allow or suppress alarm trigger for each device. As illustrated in the figure below, when the checkbox for a device is selected, the corresponding alarm is suppressed. When an alarm is triggered, it displays its ID and a brief description of the cause.
+
+(INSERT IMAGE) 
+
+## 2.4 Miscellaneous Settings 
+
+The Miscellaneous Settings page provides a table listing available set values for miscellaneous devices during GL operation. “The Miscellaneous Settings page contains a table of the selectable setting values for miscellaneous devices used during GL operation.”
+
+(INSERT IMAGE) 
+
+## 2.5 Refrigeration Configuration (High Side) 
+
+
+
+(INSERT IMAGE) 
+
+## 2.6 Refrigeration Configuration (Low Side)
+
+
+
+(INSERT IMAGE) 
+
+## 2.7 Humidity Control Configuration 
+
+
+
+(INSERT IMAGE) 
+
+## 2.8 Humidity Gain Table 
+
+
+
+(INSERT IMAGE) 
+
+## 2.9 Power Saver Dehumid Limit Table 
+
+
+
+(INSERT IMAGE) 
+
+## 2.10 Power Saver Humid Limit Table 
+
+
+
+(INSERT IMAGE) 
+
+## 2.11 Dehumid SSR Output Limit Table 
+
+
+(INSERT IMAGE) 
+
+# 3 Server Setup 
+
+
+
+(INSERT IMAGE) 
+
+## 3.1 A: System Logs
+
+The Server Settings page the entire set of operations and system processes can be monitored, managed and controlled. This page contains a long list of different groups of services to support EWC maintain a smooth operation. Different services are categorized as tabs in the service bar (indicated by the arrow in the figure).
+
+(INSERT IMAGE) 
+
+## 3.2 B: Chamber Interface Setup 
+
+The Chamber Interface submenu plays a crucial role in the configuration of EWC and chamber for control and operation. Configuration involves selecting the right chamber category, model type and controller, as well as any optional features available for the said chamber. Next, a proper communication protocol between the chamber and EWC must be established. The type of controller dictates the type of communication protocol.
+
+(INSERT IMAGE) 
+
+### 3.2.1 Simple Setup Mode  
+
+Under the Simple option, communication between the chamber and EWC is configured through three predetermined parameters: (1) Chamber Category, (2) Chamber Model and Controller, (3) Communication Interface. They are depicted in the following figure.
+
+(INSERT IMAGE) 
+
+### 3.2.2 Expert Setup Mode 
+
+The list of settings in the expert option is a configuration that was applied using the settings in the simple option. All settings initially applied in the simple option were stored in the expert list. Once applied and stored in the expert list, the settings shown in the simple option may not reflect the actual configuration between the chamber and EWC. Therefore, the correct interface and chamber settings must be examined in the list of the expert option.
+
+(INSERT IMAGE) 
+
+The expert option offers flexibility for customizing the interface configuration for the intended chamber. Only an operator with knowledge of the PLC configuration and the yaml syntax should modify the settings. Knowledge of the PLC features and its I/O modules is required to successfully configure EWC to connect to and use the chamber. The expert option consists of a list or set of parameters structured in yaml syntax, as depicted in the following figure. EWC scans this file and parses the parameters to apply the settings for chamber operation.
+
+The contents in this yaml file begins with the sample rate configuration and the type of interface used for communication, indicated by the arrow. The list continues with all the available features and specifications of the chamber that include temperature, humidity and vibration range.
+
+Custom configuration can follow any one of these two methods:
+
+Content Modification: Modify the contents of the yaml file, with an appropriate yaml syntax and data structure. For the new settings to take effect, click the Save button.
+
+Uploading Yaml File: Click the Import button to upload the yaml configuration file from the local computer. The contents of this file must follow the syntax and data structure of yaml.
+
+It is important to have a backup of the original yaml file listed on this page. Click the Export button (down-arrow) in the upper-right corner to download the yaml file to store on the local computer. This file can be used to quickly restore the chamber interface settings.
+
+## 3.3 C: Setting Database 
+
+
+(INSERT IMAGE) 
+
+
+### 3.3.1 Chambers
+
+This section provides information for chamber configuration using the Expert configuration mode. 
+
+(INSERT IMAGE) 
+
+### 3.3.2 Chambers Vars 
+
+
+(INSERT IMAGE) 
+
+### 3.3.3 System Vars 
+
+
+(INSERT IMAGE) 
+
+## 3.4 D: Server 
+
+The Server Settings page is the ``flight control center'' for EWC, where the entire set of operations and system processes can be monitored, managed and controlled. This page contains a long list of different groups of services to support EWC maintain a smooth operation. Different services are categorized as tabs in the service bar (indicated by the arrow in the figure).
+
+By default, the Server Settings page displays the Server tab (see the following figure) that provides the status of hardware and software resources of EWC, grouped into five separate panes: (1) Processor, (2) Memory, (3) Storage, (4) Processes and (5) Miscellaneous.
+
+The Processor pane provides a quick summary of the CPU clock speed, its status and current utilization. Available physical memory (called RAM) displayed in the Memory pane can be used to assess EWC's performance if it suddenly becomes non-responsive.
+
+Information about the embedded system and EWC itself is revealed in the Storage pane which lists the partitions and their current usage. The embedded system is kept secured with the root partition (called /) mounted as read-only, designated under the Mode column as RO. The first root partition being used by the embedded system is /dev/mmcblk0p2. The second root partition (inactive and thus not listed) uses /dev/mmcblk0p3 as its device name. This partition will be used to perform a system update to switch EWC to run on it upon a successful update; and the process perpetuates between /dev/mmcblk0p2 and /dev/mmcblk0p3 indefinitely for as long as update requires.
+
+(INSERT IMAGE) 
+
+Data collected from the chamber will be stored on a separate storage device with 8GB of storage capacity mounted as /appdata. An operator can use this information to determine when the logged data will use up all the available storage space and when it should be deleted to free up storage space. EWC also monitors the size of the data file to ensure there is always enough storage space for it.
+
+A list of different services (i.e., processes) is depicted under the Processes pane, showing all currently running processes that are supporting EWC and its operations. All of which are being managed (or controlled) by the services in the SERVICE tab. The Miscellaneous pane keeps a log of EWC operation, such as uptime or downtime.
+
+The second tab in the service bar is SERVICE API-CHAMBER. This tab (indicated by the arrow) manages a process called wsgi which is responsible for defining a standard interface for communication between an application or framework and a web server. It basically defines an API interface to support other protocols.
+
+
+Over time, disruption by various conditions may affect these services. Sometimes, a certain set of services (called daemons) running in the background may get interrupted or hung and must be restarted to bring them back to normal operation. Individual services that hang can also be restarted. To help manage these services, the Server Settings page has three buttons (indicated by the arrow in the upper-right corner) labeled and described as follows:
+
+Download Service Logs: To help the operator determine issues related to the performance of EWC, these issues are collected and stored as service logs. To download service logs, click the Download Service Logs button. The log file (named response.html) will be stored in the Downloads folder which can be viewed using a Web browser, as depicted in the following figure.
+
+Service logs of embedded system
+
+Factory Reset: This button will reset EWC to its factory setting.
+
+Restart Services: If any service got hung, this button can restart all the affected services by initiating all services in the proper order to restore operation.
+
+Reboot Server: Rebooting EWC will be the last resort when individual services cannot be restarted in the proper order to restore operation.
+
+(INSERT IMAGE) 
+
+## 3.4 E: Service Monitor -- Grid 
+
+
+(INSERT IMAGE) 
+
+## 3.5 F: Service Monitor -- Trend Graph 
+
+
+(INSERT IMAGE) 
+
+## 3.6 G: Service Monitor -- I/O & Overrides 
+
+
+
+(INSERT IMAGE) 
+
+### 3.6.1 Inputs: Digital 
+
+
+
+(INSERT IMAGE) 
+
+### 3.6.2 Inputs: Analog 
+
+
+(INSERT IMAGE) 
+
+### 3.6.3 Inputs: ELV 
+
+
+(INSERT IMAGE) 
+
+### 3.6.4 Outputs: Digital 
+
+
+(INSERT IMAGE) 
+
+### 3.6.5 Outpus: Analog 
+
+
+(INSERT IMAGE) 
+
+### 3.6.6 Outputs: SSR 
+
+
+
+(INSERT IMAGE) 
+
+### 3.6.7 Outputs: ELV 
+
+
+(INSERT IMAGE) 
+
+# 4 Setup and Actions
+
+
+(INSERT IMAGE) 
+
+## 4.1 PLC Actions 
+
+
+(INSERT IMAGE) 
+
+### 4.1.1 Unlock 
+
+
+
+(INSERT IMAGE) 
+
+
+### 4.1.2 Lock 
+
+
+(INSERT IMAGE) 
+
+### 4.1.3 Commit 
+
+
+(INSERT IMAGE) 
+
+
+### 4.1.4 Restore 
+
+
+(INSERT IMAGE) 
+
+## 4.2 Chamber Setup 
+
+
+
+
+(INSERT IMAGE) 
+
+### 4.2.1 Import 
+
+
+
+
+(INSERT IMAGE) 
+
+### 4.2.2 Export 
+
+
+
+(INSERT IMAGE) 
+
+## 4.3 Actions 
+
+Test technician who has completed GL controller, chamber setup and testing has two options as outlined in the following subsections.   
+
+(INSERT IMAGE) 
+
+### 4.3.1 Ship 
+
+This **Ship** button is intended for test technician who configures and tests the GL system and chamber. After all tests have been completed, the **Ship** button can be press to remove all programs and reset the system to factory default setting. The GL chamber is ready for shipment.  
+
+(INSERT IMAGE) 
+
+### 4.3.2 Logout 
+
+Click the **Logout** button to exit this menu. the write privilege for the Setup menu (see figure below).
+
+![Service page disabled](https://bitbucket.org/repo/yRoG7Eb/images/3162453210-service-page-remote-001.png)
+
+## 1.2 Log into Service 
+
+The Service page is password protected. Contact ESPEC customer service for assistance regarding the password to the Service page. The following procedure outlines the steps to access the Service page via the Menu bar. 
+
+**_Procedure:_** 
+
+1. Select **Setup** on the menu bar (or the Setup button on the home page)
+2. Select **Configuration**
+3. Select **Service** (see arrow)
+4. Enter the password and select **Submit**
+
+    ![Logging in to the Service page](https://bitbucket.org/repo/yRoG7Eb/images/3521979888-login-to-service-menu-001b.png)
+
+Once authentication is successful, the Service page appears as shown below:
+
+![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/560504880-gl-service-menu-002.png)
+
+The Service page is divided into three groups. 
+
+(INSERT FIGURE HERE)
+
+1. General service configuration options
+2. Server setup options
+3. PLC and Chamber Setup Actions 
+
+# 2 General Service Configuration Page
+
+This chapter outlines the general configuration options of all components or devices in the GL chamber. 
+
+## 2.1 Analog Input Calibration/Configuration 
+
+Calibration and configuration on all devices in the chamber are configured on this page. Each device consists of Input Value and Calibration. Maximum and minimum input values, scaled value, offset and scale-offset values. They must be entered in the designated location. 
+
+(INSERT IMAGE) 
+
+## 2.2 Control Loop PID Configuration 
+
+The Control Loop PID page consists of one to two configuration panes: Temperature and Humidity. Each pane (see figure below) allows parameter settings for each PID.   
+
+(INSERT IMAGE) 
+
+## 2.3 Digital Input Configuration 
+
+The Digital Input configuration page includes a table listing available alarm triggers. The checkboxes in the second (middle) column can be selected to allow or suppress alarm trigger for each device. As illustrated in the figure below, when the checkbox for a device is selected, the corresponding alarm is suppressed. When an alarm is triggered, it displays its ID and a brief description of the cause.
+
+(INSERT IMAGE) 
+
+## 2.4 Miscellaneous Settings 
+
+
+## 2.5 Refrigeration Configuration (High Side) 
+
+
+## 2.6 Refrigeration Configuration (Low Side)
+
+
+## 2.7 Humidity Control Configuration 
+
+
+## 2.8 Humidity Gain Table 
+
+
+## 2.9 Power Saver Dehumid Limit Table 
+
+
+## 2.10 Power Saver Humid Limit Table 
+
+
+## 2.11 Dehumid SSR Output Limit Table 
+
+
+# 3 Server Setup 
+
+## 3.1 A: System Logs
+
+The Server Settings page the entire set of operations and system processes can be monitored, managed and controlled. This page contains a long list of different groups of services to support EWC maintain a smooth operation. Different services are categorized as tabs in the service bar (indicated by the arrow in the figure).
+
+
+## 3.2 B: Chamber Interface Setup 
+
+The Chamber Interface submenu plays a crucial role in the configuration of EWC and chamber for control and operation. Configuration involves selecting the right chamber category, model type and controller, as well as any optional features available for the said chamber. Next, a proper communication protocol between the chamber and EWC must be established. The type of controller dictates the type of communication protocol.
+
+### 3.2.1 Simple Setup Mode  
+
+Under the Simple option, communication between the chamber and EWC is configured through three predetermined parameters: (1) Chamber Category, (2) Chamber Model and Controller, (3) Communication Interface. They are depicted in the following figure.
+
+### 3.2.2 Expert Setup Mode 
+
+The list of settings in the expert option is a configuration that was applied using the settings in the simple option. All settings initially applied in the simple option were stored in the expert list. Once applied and stored in the expert list, the settings shown in the simple option may not reflect the actual configuration between the chamber and EWC. Therefore, the correct interface and chamber settings must be examined in the list of the expert option.
+
+The expert option offers flexibility for customizing the interface configuration for the intended chamber. Only an operator with knowledge of the PLC configuration and the yaml syntax should modify the settings. Knowledge of the PLC features and its I/O modules is required to successfully configure EWC to connect to and use the chamber. The expert option consists of a list or set of parameters structured in yaml syntax, as depicted in the following figure. EWC scans this file and parses the parameters to apply the settings for chamber operation.
+
+The contents in this yaml file begins with the sample rate configuration and the type of interface used for communication, indicated by the arrow. The list continues with all the available features and specifications of the chamber that include temperature, humidity and vibration range.
+
+Custom configuration can follow any one of these two methods:
+
+Content Modification: Modify the contents of the yaml file, with an appropriate yaml syntax and data structure. For the new settings to take effect, click the Save button.
+
+Uploading Yaml File: Click the Import button to upload the yaml configuration file from the local computer. The contents of this file must follow the syntax and data structure of yaml.
+
+It is important to have a backup of the original yaml file listed on this page. Click the Export button (down-arrow) in the upper-right corner to download the yaml file to store on the local computer. This file can be used to quickly restore the chamber interface settings.
+
+## 3.3 C: Setting Database 
+
+### 3.3.1 Chambers
+
+This section provides information for chamber configuration using the Expert configuration mode. 
+
+### 3.3.2 Chambers Vars 
+
+
+### 3.3.3 System Vars 
+
+
+## 3.4 D: Server 
+
+The Server Settings page is the ``flight control center'' for EWC, where the entire set of operations and system processes can be monitored, managed and controlled. This page contains a long list of different groups of services to support EWC maintain a smooth operation. Different services are categorized as tabs in the service bar (indicated by the arrow in the figure).
+
+By default, the Server Settings page displays the Server tab (see the following figure) that provides the status of hardware and software resources of EWC, grouped into five separate panes: (1) Processor, (2) Memory, (3) Storage, (4) Processes and (5) Miscellaneous.
+
+The Processor pane provides a quick summary of the CPU clock speed, its status and current utilization. Available physical memory (called RAM) displayed in the Memory pane can be used to assess EWC's performance if it suddenly becomes non-responsive.
+
+Information about the embedded system and EWC itself is revealed in the Storage pane which lists the partitions and their current usage. The embedded system is kept secured with the root partition (called /) mounted as read-only, designated under the Mode column as RO. The first root partition being used by the embedded system is /dev/mmcblk0p2. The second root partition (inactive and thus not listed) uses /dev/mmcblk0p3 as its device name. This partition will be used to perform a system update to switch EWC to run on it upon a successful update; and the process perpetuates between /dev/mmcblk0p2 and /dev/mmcblk0p3 indefinitely for as long as update requires.
+
+Data collected from the chamber will be stored on a separate storage device with 8GB of storage capacity mounted as /appdata. An operator can use this information to determine when the logged data will use up all the available storage space and when it should be deleted to free up storage space. EWC also monitors the size of the data file to ensure there is always enough storage space for it.
+
+A list of different services (i.e., processes) is depicted under the Processes pane, showing all currently running processes that are supporting EWC and its operations. All of which are being managed (or controlled) by the services in the SERVICE tab. The Miscellaneous pane keeps a log of EWC operation, such as uptime or downtime.
+
+The second tab in the service bar is SERVICE API-CHAMBER. This tab (indicated by the arrow) manages a process called wsgi which is responsible for defining a standard interface for communication between an application or framework and a web server. It basically defines an API interface to support other protocols.
+
+
+Over time, disruption by various conditions may affect these services. Sometimes, a certain set of services (called daemons) running in the background may get interrupted or hung and must be restarted to bring them back to normal operation. Individual services that hang can also be restarted. To help manage these services, the Server Settings page has three buttons (indicated by the arrow in the upper-right corner) labeled and described as follows:
+
+Download Service Logs: To help the operator determine issues related to the performance of EWC, these issues are collected and stored as service logs. To download service logs, click the Download Service Logs button. The log file (named response.html) will be stored in the Downloads folder which can be viewed using a Web browser, as depicted in the following figure.
+
+Service logs of embedded system
+
+Factory Reset: This button will reset EWC to its factory setting.
+
+Restart Services: If any service got hung, this button can restart all the affected services by initiating all services in the proper order to restore operation.
+
+Reboot Server: Rebooting EWC will be the last resort when individual services cannot be restarted in the proper order to restore operation.
+
+## 3.4 E: Service Monitor -- Grid 
+
+
+## 3.5 F: Service Monitor -- Trend Graph 
+
+
+
+## 3.6 G: Service Monitor -- I/O & Overrides 
+
+
+### 3.6.1 Inputs: Digital 
+
+
+### 3.6.2 Inputs: Analog 
+
+
+### 3.6.3 Inputs: ELV 
+
+
+### 3.6.4 Outputs: Digital 
+
+
+### 3.6.5 Outpus: Analog 
+
+
+### 3.6.6 Outputs: SSR 
+
+
+### 3.6.7 Outputs: ELV 
+
+# 4 Setup and Actions
+
+## 4.1 PLC Actions 
+
+### 4.1.1 Unlock 
+
+### 4.1.2 Lock 
+
+### 4.1.3 Commit 
+
+### 4.1.4 Restore 
+
+
+## 4.2 Chamber Setup 
+
+### 4.2.1 Import 
+
+### 4.2.2 Export 
+
+## 4.3 Actions 
+
+Test technician who has completed GL controller, chamber setup and testing has two options as outlined in the following subsections.   
+
+### 4.3.1 Ship 
+
+This **Ship** button is intended for test technician who configures and tests the GL system and chamber. After all tests have been completed, the **Ship** button can be press to remove all programs and reset the system to factory default setting. The GL chamber is ready for shipment.  
+
+### 4.3.2 Logout 
+
+Click the **Logout** button to exit this menu. 
