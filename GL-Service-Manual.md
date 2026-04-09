@@ -30,15 +30,15 @@ This document describes the procedures for configuring the GL service menu and i
 
 ## 1.1 Service Page
 
-The Service page is located in the Setup menu, under the Configuration submenu. The user logged in by the GL system as the localhost user on the HMI can access the Service page via Setup in the menu bar or the system menu via the hamburger button. 
+The Service page is located in the Setup menu, under the Configuration submenu. The default localhost user on the HMI can access the Service page via the Setup option in the menu bar or through the system menu (hamburger button).
 
 ![Service page on the HMI](https://bitbucket.org/repo/yRoG7Eb/images/3625386737-service-page-localhost-001.png)
 
-If a user logs in remotely via a Web browser from a PC on the local network, they must have read/write privileges for the Setup menu in order to access the Service page. If the Service page is grayed out, you lack the write privilege for the Setup menu (see figure below).
+If a user logs in remotely via a Web browser from a PC on the local network, they must have read/write privileges for the Setup menu in order to access the Service page. If the Service page is grayed out, that user lacks the write privilege for the Setup menu (see figure below).
 
 ![Service page disabled](https://bitbucket.org/repo/yRoG7Eb/images/3162453210-service-page-remote-001.png)
 
-## 1.2 Log into Service 
+## 1.2 Accessing the Service Page
 
 The Service page is password protected. Contact ESPEC customer service for assistance regarding the password to the Service page. The following procedure outlines the steps to access the Service page via the Menu bar. 
 
@@ -55,9 +55,7 @@ Once authentication is successful, the Service page appears as shown below:
 
 ![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/560504880-gl-service-menu-002.png)
 
-The Service page is divided into three groups. 
-
-(INSERT FIGURE HERE)
+The Service page is divided into three groups.
 
 1. General service configuration options
 2. Server setup options
