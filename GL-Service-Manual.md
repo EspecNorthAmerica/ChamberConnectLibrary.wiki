@@ -55,7 +55,9 @@ Once authentication is successful, the Service page appears as shown below:
 
 ![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/560504880-gl-service-menu-002.png)
 
-The Service page is divided into three groups.
+The Service page is divided into three groups. 
+
+(INSERT FIGURE HERE)
 
 1. General service configuration options
 2. Server setup options
