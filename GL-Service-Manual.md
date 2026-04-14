@@ -51,17 +51,15 @@ The Service page is password protected. Contact ESPEC customer service for assis
 
     ![Logging in to the Service page](https://bitbucket.org/repo/yRoG7Eb/images/3521979888-login-to-service-menu-001b.png)
 
-Once authentication is successful, the Service page appears as shown below:
+Once authentication is successful, the Service page appears as shown below, with its configuration settings organized into three categories.
 
-![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/560504880-gl-service-menu-002.png)
+![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/2848918969-gl-service-menu-003b.png)
 
-The Service page is divided into three groups. 
-
-(INSERT FIGURE HERE)
-
-1. General service configuration options
-2. Server setup options
+1. General Service configuration options
+2. Server Setup options
 3. PLC and Chamber Setup Actions 
+
+Each group will be outlined and explained in the following chapters. 
 
 # 2 General Service Configuration Page
 
@@ -69,27 +67,39 @@ This chapter provides an overview of the general configuration options available
 
 ## 2.1 Analog Input Calibration/Configuration 
 
-Calibration and configuration on all devices in the chamber are configured on this page. Each device consists of Input Value and Calibration. Maximum and minimum input values, scaled value, offset and scale-offset values. They must be entered in the designated location. 
+Calibration and configuration for all devices in the chamber are managed on this page. Each device is presented in a row format and requires both an input value and a calibration type, which must be specified in the designated fields. The remaining parameters include maximum and minimum input values, scaled values, alarm values, as well as offset, delay and filter settings. 
 
-(INSERT IMAGE) 
+![Device calibration and configuration](https://bitbucket.org/repo/yRoG7Eb/images/1648695910-S2_1-analog-002a.png)
+
+To configure or modify the settings on other devices on the list, apply the paging buttons or scroll bar (described in the following table) to locate the desired device.
+
+| Number| Name      | Description |
+|-------|-----------|-----------------------|
+| 1     | Scroll bar | Drag the scroll bar up/down to move the page up/down; tab on the top/bottom arrow to gradually move up/down | 
+| 2     | Top Page   | Apply this button to get to the top page |
+| 3     | Paging Up  | Apply this button to scroll up the list per page |
+| 4     | device     | Apply this button to scroll up the list per device |
+| 5     | device     | Apply this button to scroll down the list per device |
+| 6     | Paging Down | Apply this page button to scroll down the list per page |
+| 7     | Bottom Page | Apply this button to get to the bottom page |
 
 ## 2.2 Control Loop PID Configuration 
 
-The Control Loop PID page consists of one to two configuration panes: Temperature and Humidity. Each pane (see figure below) allows parameter settings for each PID. 
+The Control Loop PID page comprises one or more configuration panes supporting temperature-only or combined temperature and humidity control, etc. Each pane (see figure below) allows parameter settings for PIDs related to temperature-only, temperature/humidity, and other available configurations. The following figure depicts a typical chamber equipped with PID control loops for temperature and humidity. 
 
-(INSERT IMAGE) 
+![Control Loop PID page](https://bitbucket.org/repo/yRoG7Eb/images/1565585863-S2_2-ctrl-loop-PID-002.png)
 
 ## 2.3 Digital Input Configuration 
 
-The Digital Input Configuration page provides a table of configurable alarm triggers. The checkboxes in the second (middle) column can be selected to allow or suppress alarm trigger for each device. As illustrated in the figure below, when the checkbox for a device is selected, the corresponding alarm is suppressed. When an alarm is triggered, it displays its ID and a brief description of the cause.
+The Digital Input Configuration page provides a table of selectable alarm triggers. The checkboxes in the second column can be selected to suppress or deselected to allow alarm trigger for each device. When the checkbox for a device is enabled, as depicted in the table, the corresponding alarm is suppressed. The unchecked boxes allow alarms to trigger. When an alarm is triggered, it displays Alarm ID and a brief description of the cause.
 
-(INSERT IMAGE) 
+![Digital Input configuration page](https://bitbucket.org/repo/yRoG7Eb/images/2277507289-S2_3-digital-input-alarms-001.png)
 
 ## 2.4 Miscellaneous Settings 
 
-The Miscellaneous Settings page provides a table listing available set values for miscellaneous devices during GL operation. “The Miscellaneous Settings page contains a table of the selectable setting values for miscellaneous devices used during GL operation.”
+The Miscellaneous Settings page contains a table of the selectable setting values for miscellaneous items used during GL operation. These items are identified as tags and are displayed in the first column. The setting values in the Value field designate their threshold operation value. For instance, as indicated in the description (last column), when the temperature set point is lower than the threshold value specified in the Value column, the refrigeration system will run in cascade mode (if possible). 
 
-(INSERT IMAGE) 
+![Miscellaneous threshold value setting](https://bitbucket.org/repo/yRoG7Eb/images/719275834-S2_4-misc-002.png)
 
 ## 2.5 Refrigeration Configuration (High Side) 
 
