@@ -51,17 +51,15 @@ The Service page is password protected. Contact ESPEC customer service for assis
 
     ![Logging in to the Service page](https://bitbucket.org/repo/yRoG7Eb/images/3521979888-login-to-service-menu-001b.png)
 
-Once authentication is successful, the Service page appears as shown below:
+Once authentication is successful, the Service page appears as shown below, with its configuration settings organized into three categories.
 
-![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/560504880-gl-service-menu-002.png)
+![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/2848918969-gl-service-menu-003b.png)
 
-The Service page is divided into three groups. 
-
-(INSERT FIGURE HERE)
-
-1. General service configuration options
-2. Server setup options
+1. General Service configuration options
+2. Server Setup options
 3. PLC and Chamber Setup Actions 
+
+Each group will be outlined and explained in the following chapters. 
 
 # 2 General Service Configuration Page
 
@@ -69,68 +67,97 @@ This chapter provides an overview of the general configuration options available
 
 ## 2.1 Analog Input Calibration/Configuration 
 
-Calibration and configuration on all devices in the chamber are configured on this page. Each device consists of Input Value and Calibration. Maximum and minimum input values, scaled value, offset and scale-offset values. They must be entered in the designated location. 
+Calibration and configuration for all devices in the chamber are managed on this page. Each device is presented in a row format and requires both an input value and a calibration type, which must be specified in the designated fields. The remaining parameters include maximum and minimum input values, scaled values, alarm values, as well as offset, delay and filter settings. 
 
-(INSERT IMAGE) 
+![Device calibration and configuration](https://bitbucket.org/repo/yRoG7Eb/images/1648695910-S2_1-analog-002a.png)
+
+To configure or modify the settings on other devices on the list, apply the paging buttons or scroll bar (described in the following table) to locate the desired device.
+
+| Number| Name      | Description |
+|-------|-----------|-----------------------|
+| 1     | Scroll bar | Drag the scroll bar up/down to move the page up/down; tab on the top/bottom arrow to gradually move up/down | 
+| 2     | Top Page   | Apply this button to get to the top page |
+| 3     | Paging Up  | Apply this button to scroll up the list per page |
+| 4     | Up   | Apply this button to scroll up the list per entry line |
+| 5     | Down | Apply this button to scroll down the list per entry line |
+| 6     | Paging Down | Apply this page button to scroll down the list per page |
+| 7     | Bottom Page | Apply this button to get to the bottom page |
 
 ## 2.2 Control Loop PID Configuration 
 
-The Control Loop PID page consists of one to two configuration panes: Temperature and Humidity. Each pane (see figure below) allows parameter settings for each PID. 
+The Control Loop PID page comprises one or more configuration panes supporting temperature-only or combined temperature and humidity control, etc. Each pane (see figure below) allows parameter settings for PIDs related to temperature-only, temperature/humidity, and other available configurations. The following figure depicts a typical chamber equipped with PID control loops for temperature and humidity. 
 
-(INSERT IMAGE) 
+![Control Loop PID page](https://bitbucket.org/repo/yRoG7Eb/images/1565585863-S2_2-ctrl-loop-PID-002.png)
 
 ## 2.3 Digital Input Configuration 
 
-The Digital Input Configuration page provides a table of configurable alarm triggers. The checkboxes in the second (middle) column can be selected to allow or suppress alarm trigger for each device. As illustrated in the figure below, when the checkbox for a device is selected, the corresponding alarm is suppressed. When an alarm is triggered, it displays its ID and a brief description of the cause.
+The Digital Input Configuration page provides a table of selectable alarm triggers. The checkboxes in the second column can be selected to suppress or deselected to allow alarm trigger for each device. When the checkbox for a device is enabled, as depicted in the table, the corresponding alarm is suppressed. The unchecked boxes allow alarms to trigger. When an alarm is triggered, it displays Alarm ID and a brief description of the cause.
 
-(INSERT IMAGE) 
+![Digital Input configuration page](https://bitbucket.org/repo/yRoG7Eb/images/2277507289-S2_3-digital-input-alarms-001.png)
 
 ## 2.4 Miscellaneous Settings 
 
-The Miscellaneous Settings page provides a table listing available set values for miscellaneous devices during GL operation. “The Miscellaneous Settings page contains a table of the selectable setting values for miscellaneous devices used during GL operation.”
+The Miscellaneous Settings page contains a table of the selectable setting values for miscellaneous items used during GL operation. These items are identified as tags and are displayed in the first column. The setting values in the Value field designate their threshold operation value. For instance, as indicated in the description (last column), when the temperature set point is lower than the threshold value specified in the Value column, the refrigeration system will run in cascade mode (if possible). 
 
-(INSERT IMAGE) 
+![Miscellaneous threshold value setting](https://bitbucket.org/repo/yRoG7Eb/images/719275834-S2_4-misc-002.png)
 
 ## 2.5 Refrigeration Configuration (High Side) 
 
+The High Side Refrigeration Configuration page provides separate panes to adjust control settings on ELV, Super Heat and Pressure. Different options of refrigerant type for the high-side system can be selected from the refrigerant list in the ELV pane. Maximum and minimum values of ELV can be adjusted by entering new values in the designated fields, along with the startup pulse and startup temperature. 
 
+The Superheat pane allows adjustment of the set value, as well as PB, Ti, and Td parameters by entering new values in the corresponding fields.
 
-(INSERT IMAGE) 
+The Pressure pane provides controls for configuring the maximum and minimum set values, as well as PB, Ti, and Td parameters, through entry of new values in the corresponding fields.
+
+The Misc. pane provides an option to configure the startup delay by entering the desired delay time in seconds.
+
+![Low-side system refrigeration configuration options](https://bitbucket.org/repo/yRoG7Eb/images/3445331145-S2_6-refrig-low-side-001a.png)
 
 ## 2.6 Refrigeration Configuration (Low Side)
 
+The Low Side Refrigeration Configuration page provides dedicated panes for configuring ELV, superheat, and pressure control parameters. The refrigerant type for the low-side system can be selected from the refrigerant list within the ELV pane. Maximum and minimum values of ELV can be adjusted by entering new values in the designated fields, along with the startup pulse and startup temperature. 
 
+The Superheat pane allows adjustment of the set value, as well as PB, Ti, and Td parameters by entering new values in the corresponding fields.
 
-(INSERT IMAGE) 
+The Pressure pane provides controls for configuring the maximum and minimum set values (psi), as well as PB, Ti, and Td parameters, through entry of new values in the corresponding fields.
+
+The Misc. pane provides an option to configure the startup delay by entering the desired delay time in seconds.
+
+![Low-side system refrigeration configuration options](https://bitbucket.org/repo/yRoG7Eb/images/92243277-S2_6-refrig-low-side-001a.png)
 
 ## 2.7 Humidity Control Configuration 
 
+The Humidity Control Configuration page contains a table of the selectable values for humidity related features during GL operation. These features are identified as tags and are displayed in the first column. Each item’s (or feature’s) behavior is determined by its value (or its checkbox) in the Value column. Each entry in the Value column can be adjusted. 
 
+For example, under the **HumiDevEnable** entry (see arrow), a value of 2 &deg;C defines the allowable deviation between the temperature setpoint and the actual process temperature before humidity control is activated. A different deviation value can be used to set the condition for enabling the humidity control. 
 
-(INSERT IMAGE) 
+![Control setting for Humidity activation](https://bitbucket.org/repo/yRoG7Eb/images/2183212133-S2_7-hunid-ctrl-001a.png)
+
+The description column provides the detail of this action.
 
 ## 2.8 Humidity Gain Table 
 
+The Humidity Gain page provides setting options for the temperature setpoint configuration and the PB multiplier. Humidity PIDs can be adjusted by applying the multiplier to the PB on the specific entry in the table (see figure below).  
 
-
-(INSERT IMAGE) 
+![Humidity gain and adjustment on PB multiplier](https://bitbucket.org/repo/yRoG7Eb/images/2741297892-S2_8-humidity-gain-001.png)
 
 ## 2.9 Power Saver Dehumid Limit Table 
 
+The Power Saver Dehumid Limit page provides setting options for the heater control power (%) and the maximum dehumidification power (%). This function defines the dehumidification power limit relative to the heater control power. As shown in the figure below, values in both columns (heater control power and maximum dehumidification power) can be adjusted by entering new values.
 
-
-(INSERT IMAGE) 
+![Adjustment table for heater control and dehumidification power](https://bitbucket.org/repo/yRoG7Eb/images/316681311-S2_9-power-saver-humid-001.png)
 
 ## 2.10 Power Saver Humid Limit Table 
 
+The Power Saver Humid Limit page provides setting options for the cooling control power (%) and the maximum humidification power (%). This feature limits the humidification power based on the selected cooling control power. As shown in the figure below, values in both columns (cooling control power and maximum dehumidification power) can be adjusted by entering new values.
 
-
-(INSERT IMAGE) 
+![Adjustment table for cooling control and humidification power](https://bitbucket.org/repo/yRoG7Eb/images/4044073287-S2_10-power-humid-saver-001.png)
 
 ## 2.11 Dehumid SSR Output Limit Table 
 
+The Dehumid SSR Output Limit page provides setting options for the temperature set point and maximum SSR dehumidification power(%). This function defines the SSR dehumidification power limit relative to the temperature set point. As shown in the figure below, values in both columns (temperature set point and maximum SSR dehumidification power) can be adjusted by entering new values.
 
-(INSERT IMAGE) 
+![Adjustment table for temperature setpoint and humidification power](https://bitbucket.org/repo/yRoG7Eb/images/2663005645-S2_11-dehumid-SSR-001.png)
 
 # 3 Server Setup 
 
