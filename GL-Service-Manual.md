@@ -61,7 +61,7 @@ Once authentication is successful, the Service page appears as shown below, with
 
 Each group will be outlined and explained in the following chapters. 
 
-# 2 General Service Configuration Page
+# 2 General Service Configuration
 
 This chapter provides an overview of the general configuration options available for all components and devices in the GL chamber.
 
@@ -161,9 +161,9 @@ The Dehumid SSR Output Limit page provides setting options for the temperature s
 
 # 3 Server Setup 
 
+This chapter provides an overview of the services on the GL system. 
 
-
-(INSERT IMAGE) 
+![Server setup pane](https://bitbucket.org/repo/yRoG7Eb/images/2760819171-Server-setup-pane-001.png)
 
 ## 3.1 A: System Logs
 
