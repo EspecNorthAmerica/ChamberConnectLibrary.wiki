@@ -194,13 +194,28 @@ As depicted in the following figure, a user who has logged in to the GL system c
 
 The Chamber Interface Setup page consists of two chamber interface configuration options: Simple and Expert. Chamber configuration involves selecting the right unit from the Chamber Category list, along with the correct model, size, communication and  optional features. 
 
-**_Note:_** The dropdown menu of the Chamber Category includes connection options for the legacy ESPEC Web Controller (EWC). The setup is only operational on EWC connected to one of the legacy ESPEC controllers (P300, SCP200, ES102) or Watlow F4 or F4T.
+**_Note:_** The dropdown menu of the Chamber Category includes interface options available in the legacy ESPEC Web Controller (EWC). The setup is only operational on EWC connected to one of the legacy ESPEC controllers (P300, SCP200, ES102), T-series Allen Bradley PLC or Watlow F4 or F4T controller.
 
 ### 3.2.1 Simple Setup Mode  
 
-The following figure depicts a typical chamber interface setup of a GL Platinous J chamber via a Simple mode. 
+The figure below illustrates a typical Simple Mode chamber interface setup for a GL Platinum J chamber.
 
 ![Chamber interface configuration via a Simple mode](https://bitbucket.org/repo/yRoG7Eb/images/4269128098-_3_2_1-chamber-interface-simple-mode-001.png)
+
+This setup page also provides information on the chamber serial number, model, and series code. The following figure illustrates configuration option asscoatied with different types of chamber and features. 
+
+![Chamber interface configuration options](https://bitbucket.org/repo/yRoG7Eb/images/1003537466-_3_2_1-chamber-interface-simple-mode-001a.png)
+
+| Item                |        Description                 |
+|---------------------|------------------------------------|
+| Chamber Category    | Category selection option          |
+| Model Type          | Chamber model type: U, L, Z or X   | 
+| Size                | Chamber size selection             |
+| Communication Option | Remote access communication option via RS232 or RS485 | 
+| Control Range Option | Available options for Wet bulb/Dry bulb, solid state control range|
+| Purge Option | Available in dry air purge (DAP) or nitrogen gas purge (NGP) | 
+
+**_Note:_** The Communication option in the Optional Features column differs from the chamber communication interface in the middle column, which defaults to an OPC-UA URL. The difference between them is as follows: The chamber communication interface specifies the protocol used to establish and manage communication between the GL system and the PLC.Access to the GL system and its user interface is provided via the endpoint URL *opc.tcp://localhost:4840* (i.e., Ethernet communication). Additionally, the chamber is equipped with a CM2 or CM4 communication port for optional serial communication via RS-232C or RS-485, allowing the operator to control the chamber directly, either independently of or alongside Ethernet communication.    
 
 ### 3.2.2 Expert Setup Mode 
 
@@ -208,19 +223,30 @@ In Expert Mode, configurations are applied based on settings defined in Simple M
 
 ![Chamber configuration in Expert Mode](https://bitbucket.org/repo/yRoG7Eb/images/2548790752-_3_2_2-chamber-interface-expert-mode-001.png)
 
-The Expert option provides flexibility for customizing the interface configuration to match the intended chamber. Modifications should only be performed by operators with knowledge of PLC configuration and YAML syntax. A thorough understanding of PLC features and associated I/O modules is required to successfully configure the GL system. The Expert option consists of a set of parameters structured in YAML format, as illustrated in the following figure. 
+The Expert option enables customization of the interface configuration to match the intended chamber. Modifications must only be performed by operators with expertise in PLC configuration and YAML syntax. Proper configuration of the GL system requires a thorough understanding of PLC functionality and associated I/O modules.
 
-The contents in this YAML file begins with the sample rate configuration and the type of interface used for communication, indicated by the arrow. The list continues with all the available features and specifications of the chamber that include temperature, humidity and vibration range.
+### 3.2.3 Saving the Configuration
+
+Here is a closer look of the YAML configuration file: It begins with the sample rate and back trace configuration, followed by the type of interface used for communication (specified under the *gl_protocol* mapping key). The list continues with the relay (time signals), OPCUA endpoint URL specifications, etc. The Chamber Interface Setup page with Expert Mode enabled is depicted in the following figure. 
+
+![Chamber interface setup page in Expert Mode](https://bitbucket.org/repo/yRoG7Eb/images/3746321155-S3_2-yaml-file-001a.png)
+
+| No. | Name | Description |
+|-----|------------|-----------------------------|
+| 1   |  Setup     | Setup menu                  |
+| 2   |  Expert Mode | Expert configuration file |
+| 3   |  Save      | Save the current setting    |
+| 4   |  Export    | Export the current configuration file |
+| 5   |  Import    | Import the current configuration      |
+| 6   |  Back      | Return to previous menu or page       |
 
 Custom configuration can follow any one of these two methods:
 
-Content Modification: Modify the contents of the YAML file, with an appropriate YAML syntax and data structure. For the new settings to take effect, click the Save button.
+1. Content Modification: Modify the contents of the YAML file based on YAML syntax and data structure. For the new settings to take effect, click the Save button (3).
 
-Uploading YAML File: Click the Import button to upload the YAML configuration file from the local computer. The contents of this file must follow the syntax and data structure of YAML.
+2. Exporting YAML file: To back up the current setting, apply export via (4) and save the file on a PC. 
 
-It is important to have a backup of the original YAML file listed on this page. Click the Export button (down-arrow) in the upper-right corner to download the YAML file to store on the local computer. This file can be used to quickly restore the chamber interface settings.
-
-# 3.2.3 Saving the Configuration
+3. Uploading YAML File: Click the Import button (5) to upload the YAML configuration file from the local computer. The contents of this file must follow the syntax and data structure of YAML.
 
 
 ## 3.3 C: Setting Database 
