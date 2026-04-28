@@ -202,7 +202,7 @@ The figure below illustrates a typical Simple Mode chamber interface setup for a
 
 ![Chamber interface configuration via a Simple mode](https://bitbucket.org/repo/yRoG7Eb/images/4269128098-_3_2_1-chamber-interface-simple-mode-001.png)
 
-This setup page also provides information on the chamber serial number, model, and series code. The following figure illustrates configuration option asscoatied with different types of chamber and features. 
+This setup page also provides information on the chamber serial number, model, and series code. The following figure illustrates configuration option associated with different types of chamber and features. 
 
 ![Chamber interface configuration options](https://bitbucket.org/repo/yRoG7Eb/images/1003537466-_3_2_1-chamber-interface-simple-mode-001a.png)
 
@@ -273,11 +273,20 @@ This section provides information for chamber configuration using the Expert con
 
 ## 3.4 D: Server 
 
-The Server Settings page is the ``flight control center'' for EWC, where the entire set of operations and system processes can be monitored, managed and controlled. This page contains a long list of different groups of services to support EWC maintain a smooth operation. Different services are categorized as tabs in the service bar (indicated by the arrow in the figure).
+The Server page is the operations center of the host OS (operating system) for the GL system, providing centralized monitoring and management of all system operations and processes. By default, it displays the services and hardware resources of the host OS, showing information of Up Time, Processor (CPU), Memory, Storage and Processes, as illustrated in the following figure.
 
-By default, the Server Settings page displays the Server tab (see the following figure) that provides the status of hardware and software resources of EWC, grouped into five separate panes: (1) Processor, (2) Memory, (3) Storage, (4) Processes and (5) Miscellaneous.
+![Server page](https://bitbucket.org/repo/yRoG7Eb/images/4027445587-S3_4-server-003a.png)
 
-The Processor pane provides a quick summary of the CPU clock speed, its status and current utilization. Available physical memory (called RAM) displayed in the Memory pane can be used to assess EWC's performance if it suddenly becomes non-responsive.
+**_Note:_** The appearance of the Service page may vary depending on the display. For example, on the HMI, the Processes pane appears at the bottom of the page and requires scrolling to access.    
+
+| No.  | Name     |     Description      | 
+|------|----------|----------------------|
+| 1    | Up Time  | Amount of time the GL system has been in operation | 
+| 2    | Processor (CPU) | Displays CPU current utilization (%), its clock speed and operating temperature |
+| 3    | Memory   | Displays current status of physical memory being used by the host OS and GL system services | 
+| 4    | Storage  | Displays information of the storage configuration and utilization (%) |
+| 5    | Process Tab | Displays different process tab for monitoring specific processes  | 
+| 6    | Processes | Displays all running processes, who initiated them, and how much CPU and memory each one is using.  | 
 
 Information about the embedded system and EWC itself is revealed in the Storage pane which lists the partitions and their current usage. The embedded system is kept secured with the root partition (called /) mounted as read-only, designated under the Mode column as RO. The first root partition being used by the embedded system is /dev/mmcblk0p2. The second root partition (inactive and thus not listed) uses /dev/mmcblk0p3 as its device name. This partition will be used to perform a system update to switch EWC to run on it upon a successful update; and the process perpetuates between /dev/mmcblk0p2 and /dev/mmcblk0p3 indefinitely for as long as update requires.
 
@@ -290,19 +299,7 @@ A list of different services (i.e., processes) is depicted under the Processes p
 The second tab in the service bar is SERVICE API-CHAMBER. This tab (indicated by the arrow) manages a process called wsgi which is responsible for defining a standard interface for communication between an application or framework and a web server. It basically defines an API interface to support other protocols.
 
 
-Over time, disruption by various conditions may affect these services. Sometimes, a certain set of services (called daemons) running in the background may get interrupted or hung and must be restarted to bring them back to normal operation. Individual services that hang can also be restarted. To help manage these services, the Server Settings page has three buttons (indicated by the arrow in the upper-right corner) labeled and described as follows:
 
-Download Service Logs: To help the operator determine issues related to the performance of EWC, these issues are collected and stored as service logs. To download service logs, click the Download Service Logs button. The log file (named response.html) will be stored in the Downloads folder which can be viewed using a Web browser, as depicted in the following figure.
-
-Service logs of embedded system
-
-Factory Reset: This button will reset EWC to its factory setting.
-
-Restart Services: If any service got hung, this button can restart all the affected services by initiating all services in the proper order to restore operation.
-
-Reboot Server: Rebooting EWC will be the last resort when individual services cannot be restarted in the proper order to restore operation.
-
-(INSERT IMAGE) 
 
 ## 3.4 E: Service Monitor -- Grid 
 
