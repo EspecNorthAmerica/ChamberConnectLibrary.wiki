@@ -167,39 +167,61 @@ This chapter provides an overview of the services on the GL system.
 
 ## 3.1 A: System Logs
 
-The Server Settings page the entire set of operations and system processes can be monitored, managed and controlled. This page contains a long list of different groups of services to support EWC maintain a smooth operation. Different services are categorized as tabs in the service bar (indicated by the arrow in the figure).
+The System Logs page keeps track of and displays various logs during the GL operation. 
 
-(INSERT IMAGE) 
+![System logs](https://bitbucket.org/repo/yRoG7Eb/images/2231919870-A_S3_1-system-logs-002.png) 
+
+The selection button in the Level dropdown list, as depicted in the following figure, provides different options to display the current logs on the GL system. Display options are available: ALL, NOTSET, DEBUG, INFO, WARNING, ERROR, and CRITICAL. Select one to filter the display. Further filtration is available through the selection of Logger Name, Trace ID, and a date and time range. 
+
+![Different display options of system logs](https://bitbucket.org/repo/yRoG7Eb/images/2600077754-A_S3_1-sys-logs-selection-001.png)
+
+The following procedure outlines the steps to list the current users who are logged in the GL system.
+
+Procedure: 
+
+1. Click the Level field
+2. Select **INFO** from the dropdown list
+3. Click the Logger Name field
+4. Select **especapi.auth** from the list
+5. The Message column displays username and IP address the user device used to log in to the GL system. 
+
+As depicted in the following figure, a user who has logged in to the GL system can be traced. 
+
+![List of authorized users who are currently logged in](https://bitbucket.org/repo/yRoG7Eb/images/698936475-A_S3_1-sys-log-especapi-auth-001.png)
+
 
 ## 3.2 B: Chamber Interface Setup 
 
-The Chamber Interface submenu plays a crucial role in the configuration of EWC and chamber for control and operation. Configuration involves selecting the right chamber category, model type and controller, as well as any optional features available for the said chamber. Next, a proper communication protocol between the chamber and EWC must be established. The type of controller dictates the type of communication protocol.
+The Chamber Interface Setup page consists of two chamber interface configuration options: Simple and Expert. Chamber configuration involves selecting the right unit from the Chamber Category list, along with the correct model, size, communication and  optional features. 
 
-(INSERT IMAGE) 
+**_Note:_** The dropdown menu of the Chamber Category includes connection options for the legacy ESPEC Web Controller (EWC). The setup is only operational on EWC connected to one of the legacy ESPEC controllers (P300, SCP200, ES102) or Watlow F4 or F4T.
 
 ### 3.2.1 Simple Setup Mode  
 
-Under the Simple option, communication between the chamber and EWC is configured through three predetermined parameters: (1) Chamber Category, (2) Chamber Model and Controller, (3) Communication Interface. They are depicted in the following figure.
+The following figure depicts a typical chamber interface setup of a GL Platinous J chamber via a Simple mode. 
 
-(INSERT IMAGE) 
+![Chamber interface configuration via a Simple mode](https://bitbucket.org/repo/yRoG7Eb/images/4269128098-_3_2_1-chamber-interface-simple-mode-001.png)
 
 ### 3.2.2 Expert Setup Mode 
 
-The list of settings in the expert option is a configuration that was applied using the settings in the simple option. All settings initially applied in the simple option were stored in the expert list. Once applied and stored in the expert list, the settings shown in the simple option may not reflect the actual configuration between the chamber and EWC. Therefore, the correct interface and chamber settings must be examined in the list of the expert option.
+In Expert Mode, configurations are applied based on settings defined in Simple Mode. All settings initially configured in Simple Mode are stored in the Expert settings list. Once these settings are applied and stored, the values displayed in Simple Mode may no longer accurately reflect the actual configuration of the chamber. Therefore, to verify the current interface and chamber settings, users should refer to the Expert settings list. A typical Expert Mode configuration is shown below:
 
-(INSERT IMAGE) 
+![Chamber configuration in Expert Mode](https://bitbucket.org/repo/yRoG7Eb/images/2548790752-_3_2_2-chamber-interface-expert-mode-001.png)
 
-The expert option offers flexibility for customizing the interface configuration for the intended chamber. Only an operator with knowledge of the PLC configuration and the yaml syntax should modify the settings. Knowledge of the PLC features and its I/O modules is required to successfully configure EWC to connect to and use the chamber. The expert option consists of a list or set of parameters structured in yaml syntax, as depicted in the following figure. EWC scans this file and parses the parameters to apply the settings for chamber operation.
+The Expert option provides flexibility for customizing the interface configuration to match the intended chamber. Modifications should only be performed by operators with knowledge of PLC configuration and YAML syntax. A thorough understanding of PLC features and associated I/O modules is required to successfully configure the GL system. The Expert option consists of a set of parameters structured in YAML format, as illustrated in the following figure. 
 
-The contents in this yaml file begins with the sample rate configuration and the type of interface used for communication, indicated by the arrow. The list continues with all the available features and specifications of the chamber that include temperature, humidity and vibration range.
+The contents in this YAML file begins with the sample rate configuration and the type of interface used for communication, indicated by the arrow. The list continues with all the available features and specifications of the chamber that include temperature, humidity and vibration range.
 
 Custom configuration can follow any one of these two methods:
 
-Content Modification: Modify the contents of the yaml file, with an appropriate yaml syntax and data structure. For the new settings to take effect, click the Save button.
+Content Modification: Modify the contents of the YAML file, with an appropriate YAML syntax and data structure. For the new settings to take effect, click the Save button.
 
-Uploading Yaml File: Click the Import button to upload the yaml configuration file from the local computer. The contents of this file must follow the syntax and data structure of yaml.
+Uploading YAML File: Click the Import button to upload the YAML configuration file from the local computer. The contents of this file must follow the syntax and data structure of YAML.
 
-It is important to have a backup of the original yaml file listed on this page. Click the Export button (down-arrow) in the upper-right corner to download the yaml file to store on the local computer. This file can be used to quickly restore the chamber interface settings.
+It is important to have a backup of the original YAML file listed on this page. Click the Export button (down-arrow) in the upper-right corner to download the YAML file to store on the local computer. This file can be used to quickly restore the chamber interface settings.
+
+# 3.2.3 Saving the Configuration
+
 
 ## 3.3 C: Setting Database 
 
