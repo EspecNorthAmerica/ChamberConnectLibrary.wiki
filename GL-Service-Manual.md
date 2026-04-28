@@ -215,7 +215,7 @@ This setup page also provides information on the chamber serial number, model, a
 | Control Range Option | Available options for Wet bulb/Dry bulb, solid state control range|
 | Purge Option | Available in dry air purge (DAP) or nitrogen gas purge (NGP) | 
 
-**_Note:_** The Communication option in the Optional Features column differs from the chamber communication interface in the middle column, which defaults to an OPC-UA URL. The difference between them is as follows: The chamber communication interface specifies the protocol used to establish and manage communication between the GL system and the PLC.Access to the GL system and its user interface is provided via the endpoint URL *opc.tcp://localhost:4840* (i.e., Ethernet communication). Additionally, the chamber is equipped with a CM2 or CM4 communication port for optional serial communication via RS-232C or RS-485, allowing the operator to control the chamber directly, either independently of or alongside Ethernet communication.    
+**_Note:_** The Communication option in the Optional Features column differs from the chamber communication interface in the middle column, which defaults to an OPC-UA URL. The chamber communication interface specifies the protocol used to establish and manage communication between the GL system and the PLC. Access to the GL system and its user interface is provided via the endpoint URL *opc.tcp://localhost:4840* (i.e., Ethernet communication). Additionally, the chamber is equipped with a CM2 or CM4 communication port for optional serial communication via RS-232C or RS-485, allowing the operator to control the chamber directly, either independently of or alongside Ethernet communication.    
 
 ### 3.2.2 Expert Setup Mode 
 
