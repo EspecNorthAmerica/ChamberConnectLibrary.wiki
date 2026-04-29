@@ -251,23 +251,42 @@ Custom configuration can follow any one of these two methods:
 
 ## 3.3 C: Setting Database 
 
+The Setting Database page provides three dropdown menus for configuring chambers: Chambers, Chambers Vars (Chamber Variables), and System Vars (System Variables), as illustrated in the figure below.
 
-(INSERT IMAGE) 
+![Setting database configuration options](https://bitbucket.org/repo/yRoG7Eb/images/635871180-S3_3-setting-databases-001a.png)
+
+| No. | Name          | Description                |
+|-----|---------------|----------------------------|
+| 1   | Chambers      | Provides dropdown menu with options to delete or create new chamber configuration |
+| 2   | Chambers Vars | Provides dropdown menu with options to create or configure optional chamber operations |
+| 3   | System Vars   | Provides dropdown menu with options to configure system settings (e.g., email server, users, network, etc.)  |
 
 
 ### 3.3.1 Chambers
 
-This section provides information for chamber configuration using the Expert configuration mode. 
+The Chambers dropdown menu allows the operator to add a new chamber by composing a new configuration file in YAML. Each chamber configuration is identified by its ID number. The default chamber has ID 1.   
 
-(INSERT IMAGE) 
+![Chamber configuration file](https://bitbucket.org/repo/yRoG7Eb/images/826759449-S3_3-setting-databases-chambers-001.png)
 
 ### 3.3.2 Chambers Vars 
 
+The Chambers Vars dropdown menu provides more options on how to configure the parameters for the selected chamber. The figure blow depicts a macros configuration in YAML to send alert emails when an alarm is tripped.
 
-(INSERT IMAGE) 
+![Example of macros setting file](https://bitbucket.org/repo/yRoG7Eb/images/1972265301-S3_3-setting-databases-chambers-vars-001a.png)
+
+| No. | Name         |   Description                  |
+|-----|--------------|--------------------------------|
+| 1   | Chamber ID   | Displays ID of the current or selected chamber |
+| 2   | Chamber Name | Displays the name or ID of the selected chamber for this configuration | 
+| 3   | Type         | Displays the type of selected configuration; e.g., macros |
+| 4   | here              | there                                                             |
+| 5   | here             |           there                                                    |
+
+Other configuration options—such as settings, template, app_settings, and profile_gl—can be constructed in the same manner. Implementing these configurations requires in-depth expertise in GL PLC operation. 
 
 ### 3.3.3 System Vars 
 
+The System Vars dropdown menu includes options for configuring system settings, API (Application Programming Interface) options, and frontend configuration (such as registration-related settings).
 
 (INSERT IMAGE) 
 
@@ -297,8 +316,6 @@ Data collected from the chamber will be stored on a separate storage device with
 A list of different services (i.e., processes) is depicted under the Processes pane, showing all currently running processes that are supporting EWC and its operations. All of which are being managed (or controlled) by the services in the SERVICE tab. The Miscellaneous pane keeps a log of EWC operation, such as uptime or downtime.
 
 The second tab in the service bar is SERVICE API-CHAMBER. This tab (indicated by the arrow) manages a process called wsgi which is responsible for defining a standard interface for communication between an application or framework and a web server. It basically defines an API interface to support other protocols.
-
-
 
 
 ## 3.4 E: Service Monitor -- Grid 
