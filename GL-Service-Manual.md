@@ -274,21 +274,27 @@ The Chambers Vars dropdown menu provides more options on how to configure the pa
 
 ![Example of macros setting file](https://bitbucket.org/repo/yRoG7Eb/images/1972265301-S3_3-setting-databases-chambers-vars-001a.png)
 
-| No. | Name         |   Description                  |
-|-----|--------------|--------------------------------|
-| 1   | Chamber ID   | Displays ID of the current or selected chamber |
-| 2   | Chamber Name | Displays the name or ID of the selected chamber for this configuration | 
-| 3   | Type         | Displays the type of selected configuration; e.g., macros |
-| 4   | here              | there                                                             |
-| 5   | here             |           there                                                    |
+| No. | Name          |   Description                  |
+|-----|---------------|--------------------------------|
+| 1   | Chamber ID    | Displays ID of the current or selected chamber |
+| 2   | Chamber Name  | Displays the name or ID of the selected chamber for this configuration | 
+| 3   | Configure Type  | Displays the type of selected configuration; e.g., macros |
+| 4   | Type Name     |  Displays the name of the macros configuration file    |
+| 5   | Type Name List | Displays a list of different files associated with the selection type (macros) |
 
 Other configuration options—such as settings, template, app_settings, and profile_gl—can be constructed in the same manner. Implementing these configurations requires in-depth expertise in GL PLC operation. 
 
 ### 3.3.3 System Vars 
 
-The System Vars dropdown menu includes options for configuring system settings, API (Application Programming Interface) options, and frontend configuration (such as registration-related settings).
+The System Vars dropdown menu includes options for configuring system settings, API (Application Programming Interface) options, and frontend configuration (such as registration-related settings). The default configuration options of this menu are depicted in the following figure. 
 
-(INSERT IMAGE) 
+![System configuration page](https://bitbucket.org/repo/yRoG7Eb/images/1024794257-S3_3-setting-databases-system-003a.png)
+
+| No.| Name       |  Description                  |
+|----|------------|-------------------------------|
+| 1  | settings   | Displays a list of configuration options for email server, user account and privileges, network settings and override option  |
+| 2  | api        | communication protocol for the GL system, specifiying assigned port (10001), baud rate (19200), data transmission protocol   | 
+| 3  | frontend   | factory configuration options on registration, factory setup status and configuration wizard page |
 
 ## 3.4 D: Server 
 
