@@ -240,7 +240,7 @@ Here is a closer look of the YAML configuration file: It begins with the sample 
 | 5   |  Import    | Import the current configuration      |
 | 6   |  Back      | Return to previous menu or page       |
 
-Custom configuration can follow any one of these two methods:
+Custom configuration may be performed using one of the following two methods:
 
 1. Content Modification: Modify the contents of the YAML file based on YAML syntax and data structure. For the new settings to take effect, click the Save button (3).
 
@@ -261,6 +261,7 @@ The Setting Database page provides three dropdown menus for configuring chambers
 | 2   | Chambers Vars | Provides dropdown menu with options to create or configure optional chamber operations |
 | 3   | System Vars   | Provides dropdown menu with options to configure system settings (e.g., email server, users, network, etc.)  |
 
+**_Note:_** The Save and Delete buttons at the bottom of the menu bar can be used to save the edited or current configuration file or delete it. The back button can be used to return to the previous page.
 
 ### 3.3.1 Chambers
 
@@ -296,6 +297,9 @@ The System Vars dropdown menu includes options for configuring system settings, 
 | 2  | api        | communication protocol for the GL system, specifiying assigned port (10001), baud rate (19200), data transmission protocol   | 
 | 3  | frontend   | factory configuration options on registration, factory setup status and configuration wizard page |
 
+
+**_Note:_** The Save and Delete buttons at the bottom of the menu bar can be used to save the edited or current configuration file or delete it. The back button can be used to return to the previous page.  
+
 ## 3.4 D: Server 
 
 The Server page is the operations center of the host OS (operating system) for the GL system, providing centralized monitoring and management of all system operations and processes. By default, it displays the services and hardware resources of the host OS, showing information of Up Time, Processor (CPU), Memory, Storage and Processes, as illustrated in the following figure.
@@ -313,16 +317,9 @@ The Server page is the operations center of the host OS (operating system) for t
 | 5    | Process Tab | Displays different process tab for monitoring specific processes  | 
 | 6    | Processes | Displays all running processes, who initiated them, and how much CPU and memory each one is using.  | 
 
-Information about the embedded system and EWC itself is revealed in the Storage pane which lists the partitions and their current usage. The embedded system is kept secured with the root partition (called /) mounted as read-only, designated under the Mode column as RO. The first root partition being used by the embedded system is /dev/mmcblk0p2. The second root partition (inactive and thus not listed) uses /dev/mmcblk0p3 as its device name. This partition will be used to perform a system update to switch EWC to run on it upon a successful update; and the process perpetuates between /dev/mmcblk0p2 and /dev/mmcblk0p3 indefinitely for as long as update requires.
+Information about the embedded system (hardware and OS) that supports the GL system is displayed in the Storage pane (Item 4) which lists the partitions and their current usage. Information includes the type of security being used to protect the host OS and the GL system. For instance, the root partition (designated as / under the Mount column) is secured by configuring it as read-only, as indicated by RO (read-only) in the Mode column. The first root partition being used by the host OS is /dev/mmcblk0p2 (listed under the Device column). The second root partition, which is inactive and therefore not listed, is assigned the device name /dev/mmcblk0p3. This partition is used to perform system updates, enabling the host OS to switch to it upon successful completion. The update process alternates between /dev/mmcblk0p2 and /dev/mmcblk0p3 as required.
 
-(INSERT IMAGE) 
-
-Data collected from the chamber will be stored on a separate storage device with 8GB of storage capacity mounted as /appdata. An operator can use this information to determine when the logged data will use up all the available storage space and when it should be deleted to free up storage space. EWC also monitors the size of the data file to ensure there is always enough storage space for it.
-
-A list of different services (i.e., processes) is depicted under the Processes pane, showing all currently running processes that are supporting EWC and its operations. All of which are being managed (or controlled) by the services in the SERVICE tab. The Miscellaneous pane keeps a log of EWC operation, such as uptime or downtime.
-
-The second tab in the service bar is SERVICE API-CHAMBER. This tab (indicated by the arrow) manages a process called wsgi which is responsible for defining a standard interface for communication between an application or framework and a web server. It basically defines an API interface to support other protocols.
-
+Data collected from the chamber will be stored on a separate storage device with roughly 10GB of storage capacity mounted as /appdata (under the Mount column). This information enables the operator to determine when logged data will exhaust available storage and when deletion is required to reclaim space. The GL system (and underlying host OS) continuously monitors data file size to ensure adequate storage capacity is maintained.
 
 ## 3.4 E: Service Monitor -- Grid 
 
