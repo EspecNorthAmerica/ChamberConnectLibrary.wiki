@@ -317,62 +317,32 @@ The Server page is the operations center of the host OS (operating system) for t
 | 5    | Process Tab | Displays different process tab for monitoring specific processes  | 
 | 6    | Processes | Displays all running processes, who initiated them, and how much CPU and memory each one is using.  | 
 
-Information about the embedded system (hardware and OS) that supports the GL system is displayed in the Storage pane (Item 4) which lists the partitions and their current usage. Information includes the type of security being used to protect the host OS and the GL system. For instance, the root partition (designated as / under the Mount column) is secured by configuring it as read-only, as indicated by RO (read-only) in the Mode column. The first root partition being used by the host OS is /dev/mmcblk0p2 (listed under the Device column). The second root partition, which is inactive and therefore not listed, is assigned the device name /dev/mmcblk0p3. This partition is used to perform system updates, enabling the host OS to switch to it upon successful completion. The update process alternates between /dev/mmcblk0p2 and /dev/mmcblk0p3 as required.
+Information about the embedded system (hardware and OS) that supports the GL system is displayed in the Storage pane (Item 4) which lists the partitions and their current usage. Information includes the type of security being used to protect the host OS and the GL system. For instance, the root partition (designated as / under the Mount column) is secured by configuring it as read-only, as indicated by RO (read-only) in the Mode column. The first root partition being used by the host OS is /dev/mmcblk0p2 (listed under the Device column). The second root partition, which is inactive and therefore not listed, is assigned the device name /dev/mmcblk0p3. This partition is used to perform system updates, enabling the host OS to switch to it upon successful completion. The update process alternates between /dev/mmcblk0p2 and /dev/mmcblk0p3 as required to ensure the system/chamber is up and running at all time.
 
 Data collected from the chamber will be stored on a separate storage device with roughly 10GB of storage capacity mounted as /appdata (under the Mount column). This information enables the operator to determine when logged data will exhaust available storage and when deletion is required to reclaim space. The GL system (and underlying host OS) continuously monitors data file size to ensure adequate storage capacity is maintained.
 
 ## 3.4 E: Service Monitor -- Grid 
 
+The Service Monitor page provides detailed information about the operating conditions and capacity of the chamber and its hardware components, as depicted in the following figure. The content of this page can be compared to that displayed on the page under the Monitor menu (refer to the Chamber Operation Manual for details). This page shows details of the refrigeration system. 
 
-(INSERT IMAGE) 
+![Service monitor page (grid format) in Constant mode](https://bitbucket.org/repo/yRoG7Eb/images/1837627623-S3_4-monitor-grid-002.png)
+
+Here is the Service Monitor page when the chamber is in Standby mode. 
+
+![Service monitor page (grid format) in Standby mode](https://bitbucket.org/repo/yRoG7Eb/images/1620604669-_3_4E-monitor-grid-001.png)
+
 
 ## 3.5 F: Service Monitor -- Trend Graph 
 
+The Service Monitor page of the Trend Graph provides detailed plots of the operating components. The content of this page can be compared to that displayed on the Trend Graph page under the Monitor menu (refer to the Chamber Operation Manual for details).
 
-(INSERT IMAGE) 
+![Service Monitor on Trend Graph display](https://bitbucket.org/repo/yRoG7Eb/images/3231980318-S3_5-service-mon-trend-graph-001.png)
 
 ## 3.6 G: Service Monitor -- I/O & Overrides 
 
+The Service Monitor page on I/O (Input/Ouput) Overrides provides detailed information regarding the inputs and outputs of Digital, Analog, SSR and ELV. The scroll bar can be used to scroll down the page to view th rest of the input/output of these components. 
 
-
-(INSERT IMAGE) 
-
-### 3.6.1 Inputs: Digital 
-
-
-
-(INSERT IMAGE) 
-
-### 3.6.2 Inputs: Analog 
-
-
-(INSERT IMAGE) 
-
-### 3.6.3 Inputs: ELV 
-
-
-(INSERT IMAGE) 
-
-### 3.6.4 Outputs: Digital 
-
-
-(INSERT IMAGE) 
-
-### 3.6.5 Outpus: Analog 
-
-
-(INSERT IMAGE) 
-
-### 3.6.6 Outputs: SSR 
-
-
-
-(INSERT IMAGE) 
-
-### 3.6.7 Outputs: ELV 
-
-
-(INSERT IMAGE) 
+![I/O (input/output) overrides page of Service Monitor](https://bitbucket.org/repo/yRoG7Eb/images/2616936079-S3_5-service-monitor-overrides-001.png)
 
 # 4 Setup and Actions
 
