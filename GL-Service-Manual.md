@@ -53,13 +53,17 @@ The Service page is password protected. Contact ESPEC customer service for assis
 
 Once authentication is successful, the Service page appears as shown below, with its configuration settings organized into three categories.
 
-![The Service apge](https://bitbucket.org/repo/yRoG7Eb/images/2848918969-gl-service-menu-003b.png)
+![The Service page on the HMI](https://bitbucket.org/repo/yRoG7Eb/images/1876857805-gl-service-menu-003-2a.png)
 
 1. General Service configuration options
 2. Server Setup options
 3. PLC and Chamber Setup Actions 
 
 Each group will be outlined and explained in the following chapters. 
+
+**_Note:_** The figure above shows the Service page on the HMI. In contrast, the final category (Item 3) appears differently when the Service page is accessed through a Web browser on a local PC, as shown below. In this view, the Dev button in the Actions group is not displayed.
+
+![The Service page on a Web browser](https://bitbucket.org/repo/yRoG7Eb/images/2848918969-gl-service-menu-003b.png)
 
 # 2 General Service Configuration
 
@@ -75,7 +79,7 @@ To configure or modify the settings on other devices on the list, apply the pagi
 
 | Number| Name      | Description |
 |-------|-----------|-----------------------|
-| 1     | Scroll bar | Drag the scroll bar up/down to move the page up/down; tab on the top/bottom arrow to gradually move up/down | 
+| 1     | Scroll bar | D rag the scroll bar up/down to move the page up/down; tab on the top/bottom arrow to gradually move up/down | 
 | 2     | Top Page   | Apply this button to get to the top page |
 | 3     | Paging Up  | Apply this button to scroll up the list per page |
 | 4     | Up   | Apply this button to scroll up the list per entry line |
@@ -294,7 +298,7 @@ The System Vars dropdown menu includes options for configuring system settings, 
 | No.| Name       |  Description                  |
 |----|------------|-------------------------------|
 | 1  | settings   | Displays a list of configuration options for email server, user account and privileges, network settings and override option  |
-| 2  | api        | communication protocol for the GL system, specifiying assigned port (10001), baud rate (19200), data transmission protocol   | 
+| 2  | api        | communication protocol for the GL system, specifying assigned port (10001), baud rate (19200), data transmission protocol   | 
 | 3  | frontend   | factory configuration options on registration, factory setup status and configuration wizard page |
 
 
@@ -342,7 +346,7 @@ The Service Monitor page of the Trend Graph provides detailed plots of the opera
 
 ## 3.6 G: Service Monitor -- I/O & Overrides 
 
-The Service Monitor page on I/O (Input/Ouput) Overrides provides detailed information regarding the inputs and outputs of Digital, Analog, SSR and ELV. The scroll bar can be used to scroll down the page to view th rest of the input/output of these components. 
+The Service Monitor page on I/O (Input/Output) Overrides provides detailed information regarding the inputs and outputs of Digital, Analog, SSR and ELV. The scroll bar can be used to scroll down the page to view the rest of the input/output of these components. 
 
 ![I/O (input/output) overrides page of Service Monitor](https://bitbucket.org/repo/yRoG7Eb/images/2616936079-S3_5-service-monitor-overrides-001.png)
 
