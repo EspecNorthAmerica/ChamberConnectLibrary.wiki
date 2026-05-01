@@ -364,12 +364,12 @@ The backup file can be restored to the GL system using the Import button. When a
 
 ## 4.3 Actions 
 
-The Actions buttons in the last category are for use by a technician who has completed the GL system configuration, chamber setup and testing. The Ship button can be used by technician to reset configurations on the GL system and chamber to factory default settings. The GL chamber is then ready for shipment. 
+The Actions buttons in the final category are intended for technicians who have completed GL system configuration, chamber setup, and testing. The Ship button resets the GL system and chamber to their factory default settings, preparing the unit for shipment.
 
-The Dev button can be used to turn on and enable the inspection mode on the HMI display software (called electron) to set up a development mode for inspection.  
+The Dev button enables inspection mode in the HMI display software (Electron), providing access to development and debugging tools. 
 
-The Logout button can be used to log out of the Service page. When the Logout button is pressed, the Service page returns to the Configuration page as shwon below. 
+The Logout button logs the user out of the Service page. When selected, the system returns to the Configuration page, as shown below.
 
 ![Service page disabled](https://bitbucket.org/repo/yRoG7Eb/images/3162453210-service-page-remote-001.png)
 
-When the Logout button is applied, getting back into the Service page requires entering the password. If the Back button (at the bottom of the menu bar) is used, the Service page simple returns to the previous page, but the Service page still remains logged in. Therefore, to protect the Service page, the Logout button must be used. 
+When the Logout button is applied, accessing the Service page again requires entering the password. In contrast, using the Back button (at the bottom of the menu bar) simply returns to the previous page while keeping the Service page logged in. Therefore, to ensure security and to protect the GL system configuration, the Logout button should be used. 
