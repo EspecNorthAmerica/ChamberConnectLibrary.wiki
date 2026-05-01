@@ -321,6 +321,8 @@ Information about the embedded system (hardware and OS) that supports the GL sys
 
 Data collected from the chamber will be stored on a separate storage device with roughly 10GB of storage capacity mounted as /appdata (under the Mount column). This information enables the operator to determine when logged data will exhaust available storage and when deletion is required to reclaim space. The GL system (and underlying host OS) continuously monitors data file size to ensure adequate storage capacity is maintained.
 
+The Processes pane displays a list of all running program instances. Each process includes details such as the associated user, CPU and memory usage, process ID, and the command that initiated it. Processes are generally initiated by the root user or by system services. The list provides detailed information on each process, enabling the operator to monitor system behavior, track all running processes, and identify those consuming excessive CPU time, which may indicate a potential issue.
+
 ## 3.4 E: Service Monitor -- Grid 
 
 The Service Monitor page provides detailed information about the operating conditions and capacity of the chamber and its hardware components, as depicted in the following figure. The content of this page can be compared to that displayed on the page under the Monitor menu (refer to the Chamber Operation Manual for details). This page shows details of the refrigeration system. 
@@ -346,7 +348,8 @@ The Service Monitor page on I/O (Input/Ouput) Overrides provides detailed inform
 
 # 4 Setup and Actions
 
-
+This chapter outlines the steps or actions 
+ 
 (INSERT IMAGE) 
 
 ## 4.1 PLC Actions 
