@@ -348,27 +348,28 @@ The Service Monitor page on I/O (Input/Ouput) Overrides provides detailed inform
 
 # 4 Setup and Actions
 
-This chapter provides an overview of the behavior of the Actions button in the lower section of the Service page. Three groups of buttons are outlined as depicted in the following figure. 
- 
-![Setup and Actions button](https://bitbucket.org/repo/yRoG7Eb/images/1300732500-S4_0-general-menu-001a.png)
+This chapter provides an overview of the behavior of the Actions buttons in the lower section of the Service page. The following figure shows these buttons grouped into three categories: PLC Actions, Chamber Setup and Actions. 
 
+![Setup and Actions buttons](https://bitbucket.org/repo/yRoG7Eb/images/2585589944-S4_0-general-menu-002.png)
                                  
 ## 4.1 PLC Actions 
 
+Once the PLC configuration is complete, it can be secured using the Lock button. To make changes, select Unlock. Use the Commit button to save changes, and Restore to revert the PLC configuration.
 
 ## 4.2 Chamber Setup 
 
+The chamber setup file can be downloaded as a backup using the Export button. On the HMI, when a USB storage device is connected to the external USB port on the side of the monitor, selecting Export saves the setup file to the USB drive. When accessing the GL system through a web browser on a local computer, selecting Export downloads the setup file to the computer’s Downloads folder.
+
+The backup file can be restored to the GL system using the Import button. When a USB drive is connected, selecting Import opens a file manager that lists all devices connected to the system. Use this list to locate the USB drive and select the setup file for upload. When accessing the GL system through a web browser, selecting Import opens the file manager, allowing you to choose a setup file from the local computer.
 
 ## 4.3 Actions 
 
-Test technician who has completed GL controller, chamber setup and testing has two options as outlined in the following subsections.   
+The Actions buttons in the last category are for use by a technician who has completed the GL system configuration, chamber setup and testing. The Ship button can be used by technician to reset configurations on the GL system and chamber to factory default settings. The GL chamber is then ready for shipment. 
 
-(INSERT IMAGE) 
+The Dev button can be used to turn on and enable the inspection mode on the HMI display software (called electron) to set up a development mode for inspection.  
 
-This **Ship** button is intended for test technician who configures and tests the GL system and chamber. After all tests have been completed, the **Ship** button can be press to remove all programs and reset the system to factory default setting. The GL chamber is ready for shipment.  
-
-(INSERT IMAGE)
-
-Click the **Logout** button to exit this menu. the write privilege for the Setup menu (see figure below).
+The Logout button can be used to log out of the Service page. When the Logout button is pressed, the Service page returns to the Configuration page as shwon below. 
 
 ![Service page disabled](https://bitbucket.org/repo/yRoG7Eb/images/3162453210-service-page-remote-001.png)
+
+When the Logout button is applied, getting back into the Service page requires entering the password. If the Back button (at the bottom of the menu bar) is used, the Service page simple returns to the previous page, but the Service page still remains logged in. Therefore, to protect the Service page, the Logout button must be used. 
