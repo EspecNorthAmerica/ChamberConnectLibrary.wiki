@@ -372,4 +372,4 @@ The Logout button logs the user out of the Service page. When selected, the syst
 
 ![Service page disabled](https://bitbucket.org/repo/yRoG7Eb/images/3162453210-service-page-remote-001.png)
 
-When the Logout button is applied, accessing the Service page again requires entering the password. In contrast, using the Back button (at the bottom of the menu bar) simply returns to the previous page while keeping the Service page logged in. Therefore, to ensure security and to protect the GL system configuration, the Logout button should be used. 
+When the Logout button is applied, accessing the Service page again requires entering the password. In contrast, using the Back button (at the bottom of the menu bar) simply returns to the previous page while keeping the Service page logged in. Therefore, to ensure security and to protect the GL system and its configuration, the Logout button should be used. 
