@@ -317,7 +317,7 @@ The Server page is the operations center of the host OS (operating system) for t
 | 5    | Process Tab | Displays different process tab for monitoring specific processes  | 
 | 6    | Processes | Displays all running processes, who initiated them, and how much CPU and memory each one is using.  | 
 
-Information about the embedded system (hardware and OS) that supports the GL system is displayed in the Storage pane (Item 4) which lists the partitions and their current usage. Information includes the type of security being used to protect the host OS and the GL system. For instance, the root partition (designated as / under the Mount column) is secured by configuring it as read-only, as indicated by RO (read-only) in the Mode column. The first root partition being used by the host OS is /dev/mmcblk0p2 (listed under the Device column). The second root partition, which is inactive and therefore not listed, is assigned the device name /dev/mmcblk0p3. This partition is used to perform system updates, enabling the host OS to switch to it upon successful completion. The update process alternates between /dev/mmcblk0p2 and /dev/mmcblk0p3 as required to ensure the system/chamber is up and running at all time.
+Information about the embedded system (hardware and OS) that supports the GL system is displayed in the Storage pane (Item 4) which lists the partitions and their current usage. Information includes the type of security being used to protect the host OS and the GL system. For instance, the root partition (designated as / under the Mount column) is secured by configuring it as read-only, indicated by RO in the Mode column. The first root partition being used by the host OS is /dev/mmcblk0p2 (listed under the Device column). The second root partition, which is inactive and therefore not listed, is assigned the device name /dev/mmcblk0p3. This partition is used to perform system updates, enabling the host OS to switch to it upon successful completion. The update process alternates between /dev/mmcblk0p2 and /dev/mmcblk0p3 as required to ensure the system/chamber is up and running at all time.
 
 Data collected from the chamber will be stored on a separate storage device with roughly 10GB of storage capacity mounted as /appdata (under the Mount column). This information enables the operator to determine when logged data will exhaust available storage and when deletion is required to reclaim space. The GL system (and underlying host OS) continuously monitors data file size to ensure adequate storage capacity is maintained.
 
@@ -348,57 +348,16 @@ The Service Monitor page on I/O (Input/Ouput) Overrides provides detailed inform
 
 # 4 Setup and Actions
 
-This chapter outlines the steps or actions 
+This chapter provides an overview of the behavior of the Actions button in the lower section of the Service page. Three groups of buttons are outlined as depicted in the following figure. 
  
-(INSERT IMAGE) 
+![Setup and Actions button](https://bitbucket.org/repo/yRoG7Eb/images/1300732500-S4_0-general-menu-001a.png)
 
+                                 
 ## 4.1 PLC Actions 
 
 
-(INSERT IMAGE) 
-
-### 4.1.1 Unlock 
-
-
-
-(INSERT IMAGE) 
-
-
-### 4.1.2 Lock 
-
-
-(INSERT IMAGE) 
-
-### 4.1.3 Commit 
-
-
-(INSERT IMAGE) 
-
-
-### 4.1.4 Restore 
-
-
-(INSERT IMAGE) 
-
 ## 4.2 Chamber Setup 
 
-
-
-
-(INSERT IMAGE) 
-
-### 4.2.1 Import 
-
-
-
-
-(INSERT IMAGE) 
-
-### 4.2.2 Export 
-
-
-
-(INSERT IMAGE) 
 
 ## 4.3 Actions 
 
@@ -406,13 +365,9 @@ Test technician who has completed GL controller, chamber setup and testing has t
 
 (INSERT IMAGE) 
 
-### 4.3.1 Ship 
-
 This **Ship** button is intended for test technician who configures and tests the GL system and chamber. After all tests have been completed, the **Ship** button can be press to remove all programs and reset the system to factory default setting. The GL chamber is ready for shipment.  
 
-(INSERT IMAGE) 
-
-### 4.3.2 Logout 
+(INSERT IMAGE)
 
 Click the **Logout** button to exit this menu. the write privilege for the Setup menu (see figure below).
 
