@@ -1,23 +1,23 @@
 # GL Controller Manuals
 
-The following list provides operation manuals for the GL controller. Click on the specific link to view its contents:
+The following list provides operation manuals for the GL controller. Select a link below or on the right to view the corresponding manual.
 
 * [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
 
 # ESPEC Web Controller (EWC) User Manuals 
 
-The following list provides EWC operation manuals for ESPEC P300, SCP220, ES102, and Watlow F4/T controllers. Click on the specific link to view its contents: 
+The following list provides EWC operation manuals for ESPEC P300, SCP220, ES102, and Watlow F4/T controllers. Select a link below or on the right to view the corresponding manual.
 
 * [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
 
 # ESPEC Web Controller and Qualmark T-Series Chambers
 
-The following list provides EWC operation manuals for T-series chambers (with Allen Bradley PLC). Click on the specific link to view its contents: 
+The following list provides EWC operation manuals for T-series chambers (with Allen Bradley PLC). Select a link below or on the right to view the corresponding manual.
 
 * [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
 
 # ChamberConnectLibrary Overview
-This library is intended to be used to connect to an control ESPEC North America environmental chambers.
+This library is intended to be used to connect to and control ESPEC North America environmental chambers.
 
 The following controllers are currently supported:
 |                               |                               |
