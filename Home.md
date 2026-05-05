@@ -14,7 +14,7 @@ The following list provides EWC operation manuals for ESPEC P300, SCP220, ES102,
 
 The following list provides EWC operation manuals for T-series chambers (with Allen Bradley PLC). Select a link below or on the right to view the corresponding manual.
 
-* [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
+* [EWC v3.3 Manual for T-series](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/EWCv3.3-Manual-for-T%E2%80%90series)
 
 # ChamberConnectLibrary Overview
 This library is intended to be used to connect to and control ESPEC North America environmental chambers.
