@@ -1,11 +1,19 @@
-# GL CONTROLLER MANUALS
+# GL Controller Manuals
 
-Click on each specific link to view its contents:
+The following list provides operation manuals for the GL controller. Click on the specific link to view its contents:
+
 * [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
 
-# LEGACY ESPEC WEB CONTROLLER USER MANUALS 
+# ESPEC Web Controller (EWC) User Manuals 
 
-Click on each specific link to view its contents:
+The following list provides EWC operation manuals for ESPEC P300, SCP220, ES102, and Watlow F4/T controllers. Click on the specific link to view its contents: 
+
+* [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
+
+# ESPEC Web Controller and Qualmark T-Series Chambers
+
+The following list provides EWC operation manuals for T-series chambers (with Allen Bradley PLC). Click on the specific link to view its contents: 
+
 * [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
 
 # ChamberConnectLibrary Overview
@@ -14,6 +22,6 @@ This library is intended to be used to connect to an control ESPEC North America
 The following controllers are currently supported:
 |                               |                               |
 |-------------------------------|-------------------------------|
-| * [GL](https://espec.com/na/products/controllers/gl_controller) | * ESPEC SCP-220 (discontinued) |
-| * [Watlow F4T](http://www.watlow.com/products/Controllers/Integrated-Multi-Function-Controllers/F4T-Integrated-Controller) | * Watlow F4 (discontinued) |
-| * [Espec P-300](http://www.espec.com/na/chamber_faq/answer/p-300/) | * ESPEC ES-102 (discontinued) |
+| [GL](https://espec.com/na/products/controllers/gl_controller) | ESPEC SCP220 (discontinued)  |
+| [Watlow F4T](http://www.watlow.com/products/Controllers/Integrated-Multi-Function-Controllers/F4T-Integrated-Controller) | Watlow F4 (discontinued) |
+| [Espec P300](http://www.espec.com/na/chamber_faq/answer/p-300/) | ESPEC ES102 (discontinued) |
