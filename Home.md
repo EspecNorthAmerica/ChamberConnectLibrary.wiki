@@ -8,7 +8,7 @@ The following list provides operation manuals for the GL controller. Select a li
 
 The following list provides EWC operation manuals for ESPEC P300, SCP220, ES102, and Watlow F4/T controllers. Select a link below or on the right to view the corresponding manual.
 
-* [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
+* [EWC v3.3 Manual for F4T](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/EWC_v3.3%E2%80%90F4T%E2%80%90Manual)
 
 # ESPEC Web Controller and Qualmark T-Series Chambers
 
