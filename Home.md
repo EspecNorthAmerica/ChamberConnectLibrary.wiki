@@ -8,5 +8,6 @@ The following controllers are currently supported:
 * Watlow F4 (discontinued)
 * Espec SCP-220 (discontinued)
 
-**GL CONTROLLER**: Click on each specific link to view its contents:
+**GL CONTROLLER USER MANUALS**
+Click on each specific link to view its contents:
 * [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
