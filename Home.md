@@ -1,3 +1,13 @@
+# GL CONTROLLER MANUALS
+
+Click on each specific link to view its contents:
+* [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
+
+# LEGACY ESPEC WEB CONTROLLER USER MANUALS 
+
+Click on each specific link to view its contents:
+* [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
+
 # ChamberConnectLibrary Overview
 This library is intended to be used to connect to an control ESPEC North America environmental chambers.
 
@@ -8,8 +18,3 @@ The following controllers are currently supported:
 * Watlow F4 (discontinued)
 * ESPEC SCP-220 (discontinued)
 * ESPEC ES-102 (discontinued)
-
-# GL CONTROLLER MANUALS
-
-Click on each specific link to view its contents:
-* [GL Service Manual](https://github.com/EspecNorthAmerica/ChamberConnectLibrary/wiki/GL-Service-Manual)
