@@ -346,7 +346,7 @@ The Service Monitor page of the Trend Graph provides detailed plots of the opera
 
 ## 3.6 G: Service Monitor -- I/O & Overrides 
 
-The Service Monitor page on I/O (Input/Output) Overrides provides detailed information regarding the inputs and outputs of Digital, Analog, SSR and ELV. The scroll bar can be used to scroll down the page to view the rest of the input/output of these components. 
+The Service Monitor page on I/O (Input/Output) Overrides provides detailed information regarding the inputs and outputs of Digital, Analog, SSR and ELV. Use the scroll bar to view the remaining input/output for these components.
 
 ![I/O (input/output) overrides page of Service Monitor](https://bitbucket.org/repo/yRoG7Eb/images/2616936079-S3_5-service-monitor-overrides-001.png)
 
