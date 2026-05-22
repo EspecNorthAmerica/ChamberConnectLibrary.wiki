@@ -1,4 +1,4 @@
-**Navigation:** [Home](./Home) | [GLController Home](https://github.com/EspecNorthAmerica/GLController/wiki) | [ESPECWebController Home](https://github.com/EspecNorthAmerica/ESPECWebController/wiki)
+**Navigation:** [Home](./Home) | [GL Controller Home](https://github.com/EspecNorthAmerica/GLController/wiki) | [ESPEC Web Controller Home](https://github.com/EspecNorthAmerica/ESPECWebController/wiki) | [Web Controller V2 Home](https://github.com/EspecNorthAmerica/WebControllerV2/wiki)
 
 **Need help?** Contact [ESPEC Support Page](https://espec.com/na/support/software)
 
